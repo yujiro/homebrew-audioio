@@ -7,7 +7,7 @@ cask "audioio" do
   desc "Menu bar switcher for default audio input and output with independent pinning"
   homepage "https://github.com/yujiro/AudioIO"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "AudioIO.app"
 end
